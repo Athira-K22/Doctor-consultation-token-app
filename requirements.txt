@@ -1,2 +1,17 @@
-fastapi
-uvicorn
+# Core Dependencies
+fastapi==0.104.1
+uvicorn[standard]==0.24.0
+python-multipart==0.0.6
+
+# Development Dependencies (optional)
+# pytest==7.4.3
+# pytest-cov==4.1.0
+# black==23.11.0
+# flake8==6.1.0
+
+# Future Dependencies (for planned features)
+# sqlalchemy==2.0.23
+# alembic==1.13.1
+# python-jose==3.3.0
+# passlib==1.7.4
+# python-decouple==3.8
